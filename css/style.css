@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0;
+
+    /* Centrar contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+section {
+    display: none;
+}
+/* Contenedor del login */
+.login-container {
+    background-color: #f2f2f2;      /* fondo gris claro */
+    padding: 30px;                  /* espacio interior */
+    border-radius: 10px;            /* bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* sombra */
+    width: 300px;                   /* ancho fijo */
+    text-align: center;             /* centra el contenido interno */
+}
+/* Campos de texto */
+input[type="text"],
+input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* Botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;   /* espacio arriba del botón */
+}
+button:hover {
+    background-color: #0056b3; /* efecto al pasar el ratón */
+}
+/* Mensaje de validación */
+#mensaje {
+    margin-top: 15px;
+    font-weight: bold;
+    color: red; /* cambiarás a verde cuando la validación sea correcta */
+}
+/* Cada párrafo tendrá su propio hueco*/
+p {
+    margin-bottom: 15px;
+}
+
+/* select*/
+select {
+    background-color: #f2f2f2;      /* fondo gris claro */
+    padding: 10px;                  /* espacio interior */
+    border-radius: 10px;            /* bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* sombra */
+    width: 100%;                   /* ancho fijo */
+    text-align: center;             /* centra el contenido interno */
+    cursor: pointer;
+}   
+/* Para que la casilla de nivel cambie de color*/
+select:hover {
+    background-color: #d4dbde;
+}
+/* Zona del juego */
+.area-juego{
+    background-color: white;        /* fondo blanco */
+    border: 2px solid black;        /* borde negro */
+    width: 1000px;                     /* ancho fijo */
+    height: 600px;                    /* alto fijo */
+    margin: 20px auto;              /* centrado horizontal con espacio arriba y abajo */
+    position: relative;             /* necesario para posicionar círculos dentro */
+    overflow: hidden;              /* Evita que los círculos se vean fuera */
+}
+/* Encabezado de información */
+.info {
+    display: flex;                  /* Convierte el contenedor en flexible */
+    justify-content: space-between; /* separa tiempo y puntuación a los lados */
+    width: 500px;
+    margin: 0 auto;                 /* centra horizontalmente */
+    font-weight: bold;              /* Pone el texto en negrita*/
+}
+/* Nivel al final del cuadro */
+#nivelActual {
+    position: absolute;             /* Coloca el texto en una posicion fija */
+    bottom: 10px;                   /* Texto a 10px de la parte de abajo*/
+    left: 10px;                     /* Coloca el texto a 10px de la izquierda*/
+    font-weight: bold;
+}
+/* Circulo */
+.circulo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;     /* lo hace redondo */
+    background-color: red;
+    position: absolute;      /* para moverlo libremente dentro del área */
+    cursor: pointer;
+}
+#results {
+    display: none;
+    text-align: center;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 400px;
+    margin: 50px auto;
+}
+
+#results h1 {
+    margin-bottom: 20px;
+}
+
+#results p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#results button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+#results button:hover {
+    background-color: #0056b3;
+}
+
