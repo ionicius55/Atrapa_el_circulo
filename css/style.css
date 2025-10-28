@@ -96,13 +96,15 @@ select:hover {
 }
 /* Circulo */
 .circulo {
-    width: 50px;
-    height: 50px;
     border-radius: 50%;     /* lo hace redondo */
     background-color: red;
     position: absolute;      /* para moverlo libremente dentro del área */
     cursor: pointer;
+    transition: transform .1s;
 }
+.circulo.verde { background: #2ecc71; }
+.circulo.amarillo { background: #f1c40f; }
+
 #results {
     display: none;
     text-align: center;
