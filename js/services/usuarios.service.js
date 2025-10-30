@@ -1,5 +1,6 @@
 // js/services/usuarios.service.js
 import { usuariosIniciales } from '../data/usuarios.data.js';
+console.log(usuariosIniciales)
 
 // Clave para guardar en localStorage
 const CLAVE = 'usuarios';
