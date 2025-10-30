@@ -71,7 +71,8 @@ select:hover {
 }
 /* Zona del juego */
 .area-juego{
-    background-color: white;        /* fondo blanco */
+    /*background-color: white;*/        /* fondo blanco */
+    background-image: url('../img/Posicion-de-la-Tierra-con-respecto-al-Sol-1000x600.jpg');
     border: 2px solid black;        /* borde negro */
     width: 1000px;                     /* ancho fijo */
     height: 600px;                    /* alto fijo */
