@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atrapa el Círculo</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <section id="login">
+      <div class="login-container">
+        <h1>Iniciar sesion</h1>
+        <form>
+          <input type="text" id="usuario" placeholder="Usuario" />
+          <p></p>
+          <input type="password" id="contraseña" placeholder="Contraseña" />
+          <p></p>
+          <button type="submit">Entrar</button>
+        </form>
+        <p id="mensaje"></p>
+      </div>
+    </section>
+
+    <section id="welcome">
+      <h1>Bienvenido</h1>
+      <p>
+        Haz click en los circulos pue aparecen. Cada acierto suma puntos. Tienes
+        30 segundos.
+      </p>
+      <label for="Nivel">Nivel</label>
+      <select id="Nivel">
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+      </select>
+      <button id="btnComenzar" type="button">Comenzar</button>
+    </section>
+
+    <section id="game">
+      <h1>Atrapa el circulo</h1>
+      <!-- Zona de información -->
+      <div class="info">
+        <span id="tiempo">Tiempo: 30</span>
+        <span id="puntuacion">Puntuacion: 0</span>
+      </div>
+      <!-- Zona del juego -->
+      <div class="area-juego" id="area-juego">
+        <p id="nivelActual">Nivel: Intermedio</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <h1>Resultados</h1>
+      <p id="mensajeResultado"></p>
+      <button id="btnReiniciar">Reiniciar</button>
+      <button id="btnSalir">Salir</button>
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
